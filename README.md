@@ -17,17 +17,29 @@
 
 Creator of **[AEGIS Academic Integrity Checker](https://github.com/sunilgentyala/aegis-integrity)** (offline, bias-aware, plagiarism and AI-text detection), **[GSH Framework](https://github.com/sunilgentyala/gsh-framework)** (agentic AI threat hunting), **[ContextGuard](https://github.com/sunilgentyala/contextguard)** (zero-trust MCP middleware), **[AegisSwarm-Core](https://github.com/sunilgentyala/AegisSwarm-Core)** (multi-agent zero-trust governance), and the **[GenAI/LLM Pentest Harness](https://github.com/sunilgentyala/genai-llm-pentest-harness)** (companion to my CSO Online pen-testing guide). Follow for new AI-security tools, threat research, and detection engineering.
 
+### Start here
+
+| If you want to... | Use | 
+|---|---|
+| Check a manuscript for citation hallucination, AI-text bias and self-plagiarism, offline | [aegis-integrity](https://github.com/sunilgentyala/aegis-integrity) (`pip install aegis-integrity`) |
+| Put zero-trust governance in front of MCP servers | [contextguard](https://github.com/sunilgentyala/contextguard) |
+| Hunt for runaway agents and poisoned MCP tools | [gsh-framework](https://github.com/sunilgentyala/gsh-framework) |
+| Audit an MCP server in an afternoon | [mcp-security-checklist](https://github.com/sunilgentyala/mcp-security-checklist) |
+| Scan container images for secrets and CIS gaps | [DockerDNA](https://github.com/sunilgentyala/DockerDNA) |
+
+If a tool saves you time, a star helps others find it. **Follow** to get new releases and write-ups as they ship.
+
 ### Flagship Projects
 
 [**AEGIS Academic Integrity Checker**](https://github.com/sunilgentyala/aegis-integrity): Offline, bias-aware academic integrity checker (v3.5, AGPL-3.0) covering citation hallucination, AI-text detection calibrated for non-native English writers, paraphrase and self-plagiarism, ghostwriting stylometry and an experimental LLM watermark test. Browser app, CLI, REST API, Docker, Claude Code plugin and MCP server, on [PyPI](https://pypi.org/project/aegis-integrity/). [![Stars](https://img.shields.io/github/stars/sunilgentyala/aegis-integrity?style=flat&color=gold)](https://github.com/sunilgentyala/aegis-integrity) [![Forks](https://img.shields.io/github/forks/sunilgentyala/aegis-integrity?style=flat&color=blue)](https://github.com/sunilgentyala/aegis-integrity/forks)
 
-[**GSH Framework**](https://github.com/sunilgentyala/gsh-framework) — Hunt playbooks and a policy-driven Sentinel reference framework for detecting runaway AI agents, unauthorized tool calls, behavioral drift, and poisoned MCP tools. MITRE ATLAS mapped. [![Stars](https://img.shields.io/github/stars/sunilgentyala/gsh-framework?style=flat&color=gold)](https://github.com/sunilgentyala/gsh-framework) [![Forks](https://img.shields.io/github/forks/sunilgentyala/gsh-framework?style=flat&color=blue)](https://github.com/sunilgentyala/gsh-framework/forks)
+[**GSH Framework**](https://github.com/sunilgentyala/gsh-framework), Hunt playbooks and a policy-driven Sentinel reference framework for detecting runaway AI agents, unauthorized tool calls, behavioral drift, and poisoned MCP tools. MITRE ATLAS mapped. [![Stars](https://img.shields.io/github/stars/sunilgentyala/gsh-framework?style=flat&color=gold)](https://github.com/sunilgentyala/gsh-framework) [![Forks](https://img.shields.io/github/forks/sunilgentyala/gsh-framework?style=flat&color=blue)](https://github.com/sunilgentyala/gsh-framework/forks)
 
-[**ContextGuard**](https://github.com/sunilgentyala/contextguard) — Zero-trust governance middleware for Model Context Protocol deployments. [![Stars](https://img.shields.io/github/stars/sunilgentyala/contextguard?style=flat&color=gold)](https://github.com/sunilgentyala/contextguard) [![Forks](https://img.shields.io/github/forks/sunilgentyala/contextguard?style=flat&color=blue)](https://github.com/sunilgentyala/contextguard/forks)
+[**ContextGuard**](https://github.com/sunilgentyala/contextguard), Zero-trust governance middleware for Model Context Protocol deployments. [![Stars](https://img.shields.io/github/stars/sunilgentyala/contextguard?style=flat&color=gold)](https://github.com/sunilgentyala/contextguard) [![Forks](https://img.shields.io/github/forks/sunilgentyala/contextguard?style=flat&color=blue)](https://github.com/sunilgentyala/contextguard/forks)
 
-[**AegisSwarm-Core**](https://sunilgentyala.github.io/AegisSwarm-Core/) — Zero-trust security and governance for autonomous multi-agent AI networks, implementing the CSA Agentic Trust Framework with SPIFFE/SPIRE identity and OPA/Rego policy-as-code. Companion research published by the [Cloud Security Alliance](https://cloudsecurityalliance.org/blog/2026/06/24/securing-the-swarm-governance-attack-surfaces-and-zero-trust-architectures-in-multi-agent-ai-environments). [![Stars](https://img.shields.io/github/stars/sunilgentyala/AegisSwarm-Core?style=flat&color=gold)](https://github.com/sunilgentyala/AegisSwarm-Core) [![Forks](https://img.shields.io/github/forks/sunilgentyala/AegisSwarm-Core?style=flat&color=blue)](https://github.com/sunilgentyala/AegisSwarm-Core/forks)
+[**AegisSwarm-Core**](https://sunilgentyala.github.io/AegisSwarm-Core/), Zero-trust security and governance for autonomous multi-agent AI networks, implementing the CSA Agentic Trust Framework with SPIFFE/SPIRE identity and OPA/Rego policy-as-code. Companion research published by the [Cloud Security Alliance](https://cloudsecurityalliance.org/blog/2026/06/24/securing-the-swarm-governance-attack-surfaces-and-zero-trust-architectures-in-multi-agent-ai-environments). [![Stars](https://img.shields.io/github/stars/sunilgentyala/AegisSwarm-Core?style=flat&color=gold)](https://github.com/sunilgentyala/AegisSwarm-Core) [![Forks](https://img.shields.io/github/forks/sunilgentyala/AegisSwarm-Core?style=flat&color=blue)](https://github.com/sunilgentyala/AegisSwarm-Core/forks)
 
-[**GenAI/LLM Pentest Harness**](https://github.com/sunilgentyala/genai-llm-pentest-harness) — Reference implementation of a GenAI/LLM/RAG pentest harness (mutate/sandbox/score/evidence loop) run against a real, deliberately vulnerable local RAG and tool-calling target. Companion to the [CSO Online pen-testing guide](https://www.csoonline.com/article/4219801/when-the-prompt-becomes-the-payload-a-practical-pen-testing-guide-for-genai-llm-and-rag-applications.html). [![Stars](https://img.shields.io/github/stars/sunilgentyala/genai-llm-pentest-harness?style=flat&color=gold)](https://github.com/sunilgentyala/genai-llm-pentest-harness) [![Forks](https://img.shields.io/github/forks/sunilgentyala/genai-llm-pentest-harness?style=flat&color=blue)](https://github.com/sunilgentyala/genai-llm-pentest-harness/forks)
+[**GenAI/LLM Pentest Harness**](https://github.com/sunilgentyala/genai-llm-pentest-harness), Reference implementation of a GenAI/LLM/RAG pentest harness (mutate/sandbox/score/evidence loop) run against a real, deliberately vulnerable local RAG and tool-calling target. Companion to the [CSO Online pen-testing guide](https://www.csoonline.com/article/4219801/when-the-prompt-becomes-the-payload-a-practical-pen-testing-guide-for-genai-llm-and-rag-applications.html). [![Stars](https://img.shields.io/github/stars/sunilgentyala/genai-llm-pentest-harness?style=flat&color=gold)](https://github.com/sunilgentyala/genai-llm-pentest-harness) [![Forks](https://img.shields.io/github/forks/sunilgentyala/genai-llm-pentest-harness?style=flat&color=blue)](https://github.com/sunilgentyala/genai-llm-pentest-harness/forks)
 
 ---
 
@@ -97,6 +109,9 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 | [awesome-ai-security](https://github.com/sunilgentyala/awesome-ai-security) | Curated collection of resources related to AI security |
 
 ---
+
+<details>
+<summary><b>Selected Publications &amp; Media (click to expand)</b></summary>
 
 ### Selected Publications & Media
 
@@ -210,9 +225,9 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 
 [Google Cloud PQC Roadmap: Signatures Trail by a Year](https://postquantum.com/security-pqc/google-cloud-pqc-roadmap/): PostQuantum.com, August 2026, Marin Ivezic cites his April 2026 Cloud Security Alliance post on post-quantum migration for cloud-native zero trust, which argued that 2026 cloud renewals were the window to negotiate PQC readiness language
 
-[When the Prompt Becomes the Payload — CSO Online promo post](https://www.linkedin.com/feed/update/urn:li:activity:7503480319363346433/): LinkedIn, CSO Online (official account), September 2026, promoting his GenAI/LLM/RAG pen-testing guide; CSO Online editor Ed Murray engaged directly in the comments, asking how conventional AppSec testing should adapt to probabilistic LLM outputs without generating false positives
+[When the Prompt Becomes the Payload, CSO Online promo post](https://www.linkedin.com/feed/update/urn:li:activity:7503480319363346433/): LinkedIn, CSO Online (official account), September 2026, promoting his GenAI/LLM/RAG pen-testing guide; CSO Online editor Ed Murray engaged directly in the comments, asking how conventional AppSec testing should adapt to probabilistic LLM outputs without generating false positives
 
-[Post-Quantum Cryptography Key Management — release announcement](https://www.linkedin.com/feed/update/urn:li:activity:7500162418845585409/): LinkedIn, Cloud Security Alliance (official account), August 2026, CSA's own comment thanks its "subject matter reviewers who always help us improve our work," naming Sunil Gentyala directly alongside the review team
+[Post-Quantum Cryptography Key Management, release announcement](https://www.linkedin.com/feed/update/urn:li:activity:7500162418845585409/): LinkedIn, Cloud Security Alliance (official account), August 2026, CSA's own comment thanks its "subject matter reviewers who always help us improve our work," naming Sunil Gentyala directly alongside the review team
 
 [Zscaler-SquareX Deal Boosts Zero Trust, Secure Browsing Capabilities](https://www.darkreading.com/remote-workforce/zscaler-squarex-deal-boosts-zero-trust-secure-browsing-capabilities): Dark Reading, expert commentary on browser-centric enforcement architecture and browser zero-trust adoption
 
@@ -228,9 +243,9 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 
 [LinkedIn share by Anthony L.](https://www.linkedin.com/posts/allawr3_post-quantum-https-migration-faces-enterprise-activity-7481745217814003712-ZcpP/): CEO of Light Rider (ex-NSA, former US Army), shares his [SC World post-quantum HTTPS article](https://www.scworld.com/perspective/post-quantum-https-migration-faces-enterprise-browser-challenges)
 
-[LinkedIn share by Chinedum Amaechi, PhD](https://www.linkedin.com/posts/chinedum-amaechi-phd-mcpn-mncs-%C2%AE-44497b53_post-quantum-https-migration-faces-enterprise-activity-7483934501828632579-awZJ/): ML/NLP Researcher and Cybersecurity Lecturer, Nnamdi Azikiwe University (Nigeria), shares his SC World post-quantum HTTPS article with commentary that "the biggest obstacle to switching to post-quantum HTTPS isn't finding quantum-safe algorithms—it's the challenge of integrating them into today's web systems and enterprise environments"
+[LinkedIn share by Chinedum Amaechi, PhD](https://www.linkedin.com/posts/chinedum-amaechi-phd-mcpn-mncs-%C2%AE-44497b53_post-quantum-https-migration-faces-enterprise-activity-7483934501828632579-awZJ/): ML/NLP Researcher and Cybersecurity Lecturer, Nnamdi Azikiwe University (Nigeria), shares his SC World post-quantum HTTPS article with commentary that "the biggest obstacle to switching to post-quantum HTTPS isn't finding quantum-safe algorithms,it's the challenge of integrating them into today's web systems and enterprise environments"
 
-[THE SIGNAL — Mattei Systems Intelligence Brief](https://www.linkedin.com/pulse/signal-mariano-mattei-1lnfe/): LinkedIn newsletter, Mariano Mattei (Founder & Principal AI Architect, Mattei Systems), August 2026, weekly cybersecurity intelligence brief builds its Executive Insight and Recommended Action sections around his CSO Online OAuth client ID spoofing article, prescribing AADSTS700016 alert retooling for client-ID cardinality spikes as "the detection the OAuth spoofing piece prescribes"
+[THE SIGNAL, Mattei Systems Intelligence Brief](https://www.linkedin.com/pulse/signal-mariano-mattei-1lnfe/): LinkedIn newsletter, Mariano Mattei (Founder & Principal AI Architect, Mattei Systems), August 2026, weekly cybersecurity intelligence brief builds its Executive Insight and Recommended Action sections around his CSO Online OAuth client ID spoofing article, prescribing AADSTS700016 alert retooling for client-ID cardinality spikes as "the detection the OAuth spoofing piece prescribes"
 
 [LinkedIn share by Sarang Pokhare](https://www.linkedin.com/posts/sarang-pokhare-digital-marketing-iim-calcutta-alumni_4-million-fake-applications-and-one-blind-activity-7492564676770344960-euib/): IIM Calcutta alumnus, shares his CSO Online OAuth client ID spoofing article, reproducing its Figure 1 attack-and-detection workflow with attribution
 
@@ -313,3 +328,5 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 - CIISec Affiliate, No. 220270 (Chartered Institute of Information Security)
 - Zenodo DOI: [10.5281/zenodo.19241166](https://doi.org/10.5281/zenodo.19241166)
 - #FoundryExpert across IDG/Foundry publications (CSO Online, CIO.com, Computerworld)
+
+</details>
