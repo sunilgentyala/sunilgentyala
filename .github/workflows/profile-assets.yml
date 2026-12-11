@@ -12,14 +12,12 @@ jobs:
   generate:
     permissions:
       contents: write
-      issues: read
-      pull-requests: read
     runs-on: ubuntu-latest
     steps:
       - name: Generate trophy
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.TROPHY_TOKEN }}
           username: sunilgentyala
           file: dist/trophy.svg
           theme: onedark
