@@ -15,9 +15,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Generate trophy
+        id: trophy
+        continue-on-error: true
         uses: Erik-Donath/github-profile-trophy@feature/generate-svg
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.TROPHY_TOKEN }}
           username: sunilgentyala
           file: dist/trophy.svg
           theme: onedark
@@ -25,6 +27,13 @@ jobs:
           max-rows: "1"
           no-frame: "true"
           no-background: "true"
+
+      # Publishing replaces the whole output branch, so carry the old trophy forward.
+      - name: Keep last trophy if generation failed
+        if: steps.trophy.outcome == 'failure'
+        run: |
+          echo "::warning::Trophy not refreshed. Check that the TROPHY_TOKEN secret is a valid, unexpired personal access token."
+          curl -fsSL --create-dirs -o dist/trophy.svg https://raw.githubusercontent.com/${{ github.repository }}/output/trophy.svg
 
       - uses: Platane/snk@v3
         id: snake
