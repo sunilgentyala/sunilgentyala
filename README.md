@@ -7,7 +7,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2642-3479)
 [![CSA Badge](https://img.shields.io/badge/Cloud_Security_Alliance-Expert-005F9E?style=for-the-badge)](https://cloudsecurityalliance.org/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00629B&center=true&vCenter=true&width=800&lines=Open-Source+Security+Tools+for+Agentic+AI+%26+MCP;Creator%3A+GSH+Framework+%C2%B7+ContextGuard+%C2%B7+AegisSwarm-Core;IEEE+Senior+Member+%7C+145%2B+Papers+Peer+Reviewed+in+2026;Follow+for+New+Tools%2C+Threat+Research+%26+Detection+Engineering)](https://github.com/sunilgentyala)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00629B&center=true&vCenter=true&width=800&lines=Open-Source+Security+Tools+for+Agentic+AI+%26+MCP;Creator%3A+GSH+Framework+%C2%B7+ContextGuard+%C2%B7+AegisSwarm-Core;IEEE+Senior+Member+%7C+146%2B+Papers+Peer+Reviewed+in+2026;Follow+for+New+Tools%2C+Threat+Research+%26+Detection+Engineering)](https://github.com/sunilgentyala)
 
 </div>
 
@@ -60,7 +60,7 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 - National Cyber Awards Alan Turing Cyber Leadership Award nominee
 - HCLTech designated expert representative to the Cloud Security Alliance
 - 40+ open-source security and AI research projects spanning MCP security, post-quantum cryptography, zero-knowledge proofs, and agentic AI governance
-- Peer reviewer of 145 manuscripts across 15 journals and conferences (IEEE Access, Elsevier journals, IEEE T-IFS, TPAMI and TGCN, BTS-I2C, COMSNETS, ARIIA, IDEA, NEleX, ICTMOD, ICETCI, EJCSI, JICS, Cyber Defense Review), plus Cloud Security Alliance working-group artifacts
+- Peer reviewer of 146 manuscripts across 15 journals and conferences (IEEE Access, Elsevier journals, IEEE T-IFS, TPAMI and TGCN, BTS-I2C, COMSNETS, ARIIA, IDEA, NEleX, ICTMOD, ICETCI, EJCSI, JICS, Cyber Defense Review), plus Cloud Security Alliance working-group artifacts
 - Judge, Freed Family Pitch Competition 2026, UT Austin McCombs (Herb Kelleher Entrepreneurship Center), preliminary round and semi-finals
 - Peer reviewer, [Cyber Defense Review](https://cyberdefensereview.army.mil/): peer-reviewed journal of the U.S. Army Cyber Institute at West Point (2026)
 
