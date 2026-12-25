@@ -60,7 +60,8 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 - National Cyber Awards Alan Turing Cyber Leadership Award nominee
 - HCLTech designated expert representative to the Cloud Security Alliance
 - 40+ open-source security and AI research projects spanning MCP security, post-quantum cryptography, zero-knowledge proofs, and agentic AI governance
-- Active peer reviewer for IEEE, CSA, and international conferences
+- Peer reviewer of 145 manuscripts across 15 journals and conferences (IEEE Access, Elsevier journals, IEEE T-IFS, TPAMI and TGCN, BTS-I2C, COMSNETS, ARIIA, IDEA, NEleX, ICTMOD, ICETCI, EJCSI, JICS, Cyber Defense Review), plus Cloud Security Alliance working-group artifacts
+- Judge, Freed Family Pitch Competition 2026, UT Austin McCombs (Herb Kelleher Entrepreneurship Center), preliminary round and semi-finals
 - Peer reviewer, [Cyber Defense Review](https://cyberdefensereview.army.mil/): peer-reviewed journal of the U.S. Army Cyber Institute at West Point (2026)
 
 ---
