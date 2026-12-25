@@ -7,7 +7,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-2642-3479)
 [![CSA Badge](https://img.shields.io/badge/Cloud_Security_Alliance-Expert-005F9E?style=for-the-badge)](https://cloudsecurityalliance.org/)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00629B&center=true&vCenter=true&width=800&lines=Open-Source+Security+Tools+for+Agentic+AI+%26+MCP;Creator%3A+GSH+Framework+%C2%B7+ContextGuard+%C2%B7+AegisSwarm-Core;IEEE+Senior+Member+%7C+38%2B+Peer-Reviewed+Papers+in+2026;Follow+for+New+Tools%2C+Threat+Research+%26+Detection+Engineering)](https://github.com/sunilgentyala)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00629B&center=true&vCenter=true&width=800&lines=Open-Source+Security+Tools+for+Agentic+AI+%26+MCP;Creator%3A+GSH+Framework+%C2%B7+ContextGuard+%C2%B7+AegisSwarm-Core;IEEE+Senior+Member+%7C+39%2B+Peer-Reviewed+Papers+in+2026;Follow+for+New+Tools%2C+Threat+Research+%26+Detection+Engineering)](https://github.com/sunilgentyala)
 
 </div>
 
