@@ -53,7 +53,7 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 
 - Lead Cybersecurity and AI Security Consultant at HCLTech, managing Fortune 500 client security programs
 - IEEE Senior Member (No. 101760715) with ORCID 0009-0005-2642-3479
-- 20 peer-reviewed IEEE conference papers accepted in 2026 (plus CIBB 2026), 15 published on IEEE Xplore (PRAVAL, CADLP, SybilShield-Core, IMM-CI/Identity 3.0, ContextGuard Supply Chain, AdaptFlow, ARGUS, two IEEE MetroAeroSpace 2026 papers, ContextGuard-MCP-PQC, TRACE-MAS, CyberFuse-CI, DKG-TLAN, the ICCES 2026 quantum-safe metadata paper, and PAQO)
+- 20 peer-reviewed IEEE conference papers accepted in 2026 (plus CIBB 2026), 16 published on IEEE Xplore (LUCID-ICS, PRAVAL, CADLP, SybilShield-Core, IMM-CI/Identity 3.0, ContextGuard Supply Chain, AdaptFlow, ARGUS, two IEEE MetroAeroSpace 2026 papers, ContextGuard-MCP-PQC, TRACE-MAS, CyberFuse-CI, DKG-TLAN, the ICCES 2026 quantum-safe metadata paper, and PAQO)
 - Applied research published with the Cloud Security Alliance on zero-trust architectures for multi-agent AI (June 2026)
 - 2026 Cybersecurity Excellence Awards Bronze, Cybersecurity Professional of the Year
 - Shortlisted, 2026 Cyber Security Influencer of the Year (Cyber Security Awards)
@@ -119,6 +119,7 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 
 | Paper | Venue |
 |---|---|
+| [LUCID-ICS: An Explainable, LLM-Ready Triage Framework for SCADA/ICS Intrusion Detection](https://ieeexplore.ieee.org/document/11820213) | IEEE MILCOM 2026, DOI: [10.1109/MILCOM67113.2026.11820213](https://ieeexplore.ieee.org/document/11820213) (published, IEEE Xplore) |
 | [A Multi-Stage NLP Framework for Enterprise Data Protection in Public LLM Interactions (CADLP)](https://ieeexplore.ieee.org/abstract/document/11570292) | IEEE ICIRCA 2026, DOI: [10.1109/icirca69024.2026.11570292](https://ieeexplore.ieee.org/abstract/document/11570292) (published, IEEE Xplore) |
 | [SybilShield-Core: A Composite Trust Scoring Framework for Sybil Attack Mitigation in Permissionless Blockchain Networks](https://ieeexplore.ieee.org/document/11604799) | IEEE ICICDS 2026, Paper ID ICICDS-690, DOI: [10.1109/ICICDS70526.2026.11604799](https://ieeexplore.ieee.org/document/11604799) (published, IEEE Xplore) |
 | [Post-Quantum Security Framework for Model Context Protocol Using ContextGuard](https://ieeexplore.ieee.org/document/11708388) | IEEE ICSCSA 2026, DOI: [10.1109/ICSCSA69367.2026.11708388](https://ieeexplore.ieee.org/document/11708388) (published, IEEE Xplore) |
@@ -138,6 +139,8 @@ He is the creator of open-source security frameworks including **ContextGuard** 
 | Quantum-Assisted Clinical Risk Factor Selection for Diabetes Readmission Prediction | CIBB 2026, Quantum AI for Bioinformatics track (QAOA on a 54-qubit superconducting processor, with Floriano Caprio, Matteo Tortora, and Paolo Soda) |
 
 #### Journal Publications & Preprints
+
+[Evidence Fusion under Uncertain Provenance in LLM Agent Security: An Exact Deletion Envelope and the Lineage Attack Surface](https://doi.org/10.1016/j.ins.2026.124595) (DOI: [10.1016/j.ins.2026.124595](https://doi.org/10.1016/j.ins.2026.124595)): Information Sciences (Elsevier, 2026), co-authored with Suresh Kumar Darisi, Akhila Kasturi and Vahiduddin Shariff
 
 [Zero-Trust Data Pipelines for Enterprise AI Systems](https://jrtcse.com/) (DOI: [10.70589/JRTCSE.2026.14.2.2](https://doi.org/10.70589/JRTCSE.2026.14.2.2)): JRTCSE, co-authored with Sunil Kumar Mudusu (Church Mutual Insurance)
 
